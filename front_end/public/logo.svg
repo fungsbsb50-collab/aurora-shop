@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104" width="104" height="104">
+  <defs>
+    
+    <linearGradient id="aBorderGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+
+    
+    <linearGradient id="streakGrad" x1="0%" y1="80%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    
+    <linearGradient id="blockBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101015" />
+      <stop offset="100%" stop-color="#070709" />
+    </linearGradient>
+
+    
+    <clipPath id="blockClip">
+      <rect x="0" y="0" width="104" height="104" rx="16" />
+    </clipPath>
+  </defs>
+
+  
+  <rect width="104" height="104" rx="16" fill="url(#blockBg)" />
+
+  
+  <rect x="1.5" y="1.5" width="101" height="101" rx="14.5" fill="none" stroke="#27272A" stroke-width="1" />
+
+  
+  <g clip-path="url(#blockClip)">
+    <g transform="translate(19, 15)">
+      
+      <path d="M 4 72 C 16 48, 24 14, 35 6 C 46 14, 54 48, 66 72 L 54 72 C 47 55, 42 36, 35 24 C 28 36, 23 55, 16 72 Z" fill="#14141A" stroke="url(#aBorderGrad)" stroke-width="2.6" stroke-linejoin="round" />
+
+      
+      <path d="M 4 44 C 26 30, 52 20, 76 23" fill="none" stroke="url(#streakGrad)" stroke-width="2.4" stroke-linecap="round" />
+
+      
+      <path d="M 2 54 C 36 44, 60 34, 64 23" fill="none" stroke="url(#streakGrad)" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.9" />
+    </g>
+  </g>
+</svg>

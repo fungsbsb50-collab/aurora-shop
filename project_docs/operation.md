@@ -1,0 +1,29 @@
+# git
+```bash
+git checkout main # start from the main
+git pull origin main # download the main files
+
+git checkout -b docs/added_md # create a new branch
+
+git add . 
+git commit -m "..."
+git push -u origin docs/added_md # push the branch to the origin
+```
+
+Pull request, merge
+
+## git download
+
+```bash
+git pull origin main # download files from main
+```
+
+## git delete
+
+```bash
+git branch -d origin docs/added_md
+```
+
+# pyhton
+
+python -m uvicorn api:app -- reload
