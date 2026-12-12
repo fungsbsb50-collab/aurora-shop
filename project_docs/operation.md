@@ -21,7 +21,7 @@ git pull origin main # download files from main
 ## git delete
 
 ```bash
-git branch -d origin docs/added_md
+git branch -d origin docs/added_md # immediate detete when merged, very important
 ```
 
 # pyhton
