@@ -3,6 +3,8 @@
 git checkout main # start from the main
 git pull origin main # download the main files
 
+git status # check what u changed
+
 git checkout -b docs/added_md # create a new branch
 
 git add . 
