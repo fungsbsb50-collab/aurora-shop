@@ -11,8 +11,13 @@
 
 - [x] `DESIGN_TOKENS.md` — 5 theme modes (`Light`, `Dark`, `Aurora`, `Neon Kowloon`, `Auto`), colors & typography
 - [x] `ICONS.md` — 12-icon catalog, stroke rules, `useDeviceType` sizing & `lib/theme.ts` mapping
+<<<<<<< HEAD
+- [x] `BUTTONS.md` — Primary CTA, secondary/ghost, icon buttons, loading & sold-out states
+- [x] `INPUTS.md` — Text inputs, search bar, size pills (`S/M/L/XL`), quantity steppers & validation
+=======
 - [ ] `BUTTONS.md` — Primary CTA, secondary/ghost, icon buttons, loading & sold-out states
 - [ ] `INPUTS.md` — Text inputs, search bar, size pills (`S/M/L/XL`), quantity steppers & validation
+>>>>>>> main
 - [ ] `NAVIGATION.md` — Top navbar (logo, links, `EN/ZH` toggle, theme switcher, cart badge) & mobile drawer
 - [ ] `PRODUCT_CARD.md` — Apparel photo frame, `HK$` pricing, real-time stock badges & quick-add
 - [ ] `CART_DRAWER.md` — Slide-over draft cart, item/size summary, live stock alerts & checkout trigger
